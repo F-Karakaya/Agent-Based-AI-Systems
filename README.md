@@ -1,24 +1,24 @@
 # Agent-Based AI Systems
 
-> **Design, Orchestrate, and Trace Autonomous Agents**
+> **Design, Orchestrate and Trace Autonomous Agents**
 
-This repository provides a comprehensive, production-quality implementation of Agentic AI systems. It demonstrates the core primitives of autonomous agents—including planning, memory, tool usage, and multi-agent orchestration—using a modular, dependency-free architecture that simulates industry-standard frameworks like LangChain, LangGraph, and CrewAI.
+This repository provides a comprehensive, production-quality implementation of Agentic AI systems. It demonstrates the core primitives of autonomous agents—including planning, memory, tool usage and multi-agent orchestration—using a modular, dependency-free architecture that simulates industry-standard frameworks like LangChain, LangGraph and CrewAI.
 
 ## 🎯 Objective
 
-The goal of this project is to demystify "Agentic AI" by building it from first principles. It serves as an educational reference and a functional template for building reliable, deterministic, and effective AI agents.
+The goal of this project is to demystify "Agentic AI" by building it from first principles. It serves as an educational reference and a functional template for building reliable, deterministic and effective AI agents.
 
 Key capabilities demonstrated:
 *   **Single-Agent Reasoning**: ReAct loops with tool integration.
 *   **Planning**: Explicit task decomposition and replanning upon failure.
-*   **Orchestration**: State-based workflows (LangGraph style), Role-based teams (CrewAI style), and Agent Chat (AutoGen style).
-*   **Evaluation**: Latency analysis, success rate tracking, and execution tracing.
+*   **Orchestration**: State-based workflows (LangGraph style), Role-based teams (CrewAI style) and Agent Chat (AutoGen style).
+*   **Evaluation**: Latency analysis, success rate tracking and execution tracing.
 
 ## 🚀 Overview of Agent-Based Systems
 
 An **AI Agent** differs from a standard LLM chatbot in its ability to *act*.
 *   **LLM**: "I think."
-*   **Agent**: "I think, I plan, I use tools, I remember, and I act."
+*   **Agent**: "I think, I plan, I use tools, I remember and I act."
 
 This repository implements this cognitive architecture:
 `Perception -> Memory -> Reasoning (Planner) -> Action (Executor) -> Observation`
@@ -123,7 +123,7 @@ Visualizing agent confidence over time:
 
 ## 🧠 Theoretical Background
 
-*   **ReAct**: A synergy between **Reasoning** and **Acting**. The model generates a thought, decides an action, executes it, and observes the output.
+*   **ReAct**: A synergy between **Reasoning** and **Acting**. The model generates a thought, decides an action, executes it and observes the output.
 *   **RAG (Retrieval Augmented Generation)**: Using `LongTermMemory` to fetch relevant context before answering.
 *   **Planning**: The shift from greedy next-token prediction to global optimization via `task_decomposition`.
 
