@@ -132,9 +132,11 @@ For a deeper dive, read:
 *   [Planning vs ReAct](docs/planning_vs_react.md)
 *   [Orchestration Patterns](docs/orchestration_patterns.md)
 
----
+## 👤 Author
 
 Furkan Karakaya
 AI & Computer Vision Engineer
-Email link [se.furkankarakaya@gmail.com](mailto:se.furkankarakaya@gmail.com)
-Star request line exactly as provided
+
+📧 [se.furkankarakaya@gmail.com](mailto:se.furkankarakaya@gmail.com)
+
+## ⭐ If this project helps your workflow or research, consider starring the repository.
