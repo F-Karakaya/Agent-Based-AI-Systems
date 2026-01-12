@@ -1,0 +1,4 @@
+Task: Analyze the sentiment of the last 10 reviews for Product X and summarize them in a file.
+
+Plan:
+[]
